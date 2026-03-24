@@ -1,4 +1,4 @@
-### Hi there 👋
+### Hello, I'm Renee 👋
 
 <!--
 **rowusupoku/rowusupoku** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,5 +15,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-- 💬 About me: My name is Renee! I am currently a student attending Smith College and working on a bachelor's degree in computer science! 
+- 💬 About me: I am a recent graduate of Smith College with a bachelor's in Computer Science
 - 😄 Pronouns: she/her
